@@ -14,9 +14,7 @@ if (process.env.JWT_SECRET === 'dummy_jwt_secret') {
   console.warn('⚠️  Using dummy JWT secret. Please set JWT_SECRET for production.');
 }
 
-// MongoDB Connection String Format:
-// mongodb+srv://<username>:<password>@<cluster>.mongodb.net/<database>?retryWrites=true&w=majority
-// Example: mongodb+srv://myuser:mypassword@cluster0.mongodb.net/zidio?retryWrites=true&w=majority
+
 const MONGODB_URI = process.env.MONGODB_URI;
 process.env.JWT_SECRET = process.env.JWT_SECRET;
 
